@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courier Tracking</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        .box {
+            background-color: white;
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>📦 Courier Tracker</h1>
+
+        <p>Check Your Courier Delivery Status</p>
+
+        <input type="text" id="trackid" placeholder="Enter Tracking ID">
+
+        <br><br>
+
+        <button onclick="checkStatus()">Check Status</button>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script>
+
+        function checkStatus() {
+
+            var id = document.getElementById("trackid").value;
+
+            if (id == "TRK123") {
+                document.getElementById("result").innerHTML =
+                "Delivered<br>Your courier has been received.<br>Location: Thoothukudi";
+            }
+
+            else if (id == "TRK456") {
+                document.getElementById("result").innerHTML =
+                "Out for Delivery<br>Your courier is coming.<br>Location: Thoothukudi";
+            }
+
+            else if (id == "TRK789") {
+                document.getElementById("result").innerHTML =
+                "In Transit<br>Your courier is on the way.<br>Location: Madurai";
+            }
+
+            else {
+                document.getElementById("result").innerHTML =
+                "Invalid Tracking ID";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
